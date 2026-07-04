@@ -1,0 +1,16 @@
+{
+  "name": "stives-booking-analytics",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Daily Specsavers St Ives booking availability analytics dashboard",
+  "scripts": {
+    "report": "node specsavers-stives-analytics.js"
+  },
+  "dependencies": {
+    "@playwright/test": "latest",
+    "csv-writer": "latest",
+    "dayjs": "latest",
+    "nodemailer": "latest"
+  },
+  "devDependencies": {}
+}
